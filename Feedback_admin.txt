@@ -1,0 +1,10 @@
+Lỗi: 
+1.Mã bệnh nhân ở phần thêm bệnh nhân
+Đề xuất sửa: Xóa phần thêm mã bệnh nhân, để hệ thống tự động thêm (theo thứ tự stack)
+2.Số điện thoại ở phần thêm bệnh nhân
+-Khi nhập số điện thoại không hợp lên thì báo lỗi: new row for relation "BenhNhan" violates check constraint "chk_benhnhan_sdt"
+-Đề xuất sửa: Đổi dòng báo lỗi thành "Số điện thoại không hợp lệ!"
+3. Hiển thị ngày ở phần danh sách bệnh nhân.
+-Ví dụ: Thêm 01/01/2005 thì hiển thị 2005-12-31T17:00:00.000Z
+-Đề xuất sửa: Sửa ngày hiển thị, khả năng do logic hiển thị
+4.Không biết sao nhưng mỗi lần mở cổng BN thì màn hình nhấp nháy không bấm vào đâu được
